@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
-import type { CartItem, Product } from "@/data/products";
+import type { Product } from "@/data/products";
 import {
   addToCart,
   buildWhatsAppMessage,
@@ -11,6 +11,7 @@ import {
   removeFromCart,
   updateQuantity,
 } from "@/lib/cart";
+import type { CartItem } from "@/lib/cart";
 
 const CartContext = createContext<{
   items: CartItem[];
